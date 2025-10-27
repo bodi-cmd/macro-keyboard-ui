@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/macro-keyboard-ui/static/css/main.0b7d303a.css",
+    "main.js": "/macro-keyboard-ui/static/js/main.49fff4af.js",
+    "static/js/453.f33cd0c6.chunk.js": "/macro-keyboard-ui/static/js/453.f33cd0c6.chunk.js",
+    "static/media/keypad3_no_bg.png": "/macro-keyboard-ui/static/media/keypad3_no_bg.84f32d58dee5fa7c629c.png",
+    "index.html": "/macro-keyboard-ui/index.html",
+    "main.0b7d303a.css.map": "/macro-keyboard-ui/static/css/main.0b7d303a.css.map",
+    "main.49fff4af.js.map": "/macro-keyboard-ui/static/js/main.49fff4af.js.map",
+    "453.f33cd0c6.chunk.js.map": "/macro-keyboard-ui/static/js/453.f33cd0c6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0b7d303a.css",
+    "static/js/main.49fff4af.js"
+  ]
+}
