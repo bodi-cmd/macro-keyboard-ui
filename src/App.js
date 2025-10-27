@@ -1,25 +1,33 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react'
+import style from './App.module.scss'
+import keypadImg from './assets/images/keypad3_no_bg.png'
+import MenuAccordion from './components/MenuAccordion'
+import { ThemeProvider } from '@emotion/react'
+import { createTheme } from '@mui/material'
+import MenuComponent from './components/MenuComponent'
 
-function App() {
+const darkTheme = createTheme({
+  palette: {
+    mode: 'dark',
+    primary: {
+      main: "#ff963b"
+    }
+  },
+});
+
+const App = () => {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <ThemeProvider theme={darkTheme}>
+    <div className={style.mainContainer}>
+      <div className={style.imgContainer}>
+        <img src={keypadImg}></img>
+      </div>
+      <div className={style.content}>
+        <MenuComponent></MenuComponent>
+      </div>
     </div>
-  );
+    </ThemeProvider>
+  )
 }
 
-export default App;
+export default App
